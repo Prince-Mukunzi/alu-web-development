@@ -1,0 +1,210 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow-x: hidden;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+h1{
+    font-size: 120px;
+    line-height: 12px;
+}
+button{
+    padding: 16px 24px;
+    background-color: #C271FF;
+    color: #ffffff;
+    border-radius: 100px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    margin-top: 4em;
+    text-transform: uppercase;
+}
+span{
+    color: #C271FF;
+}
+p{
+    color: #cccccc;
+    font-size: .9em;
+}
+section{
+    position: relative;
+    top: 0;
+    padding: 8em 12em;
+}
+header::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: linear-gradient(to bottom, rgba(7, 22, 41, 0.3) 0%, rgba(7, 22, 41, 0.8) 100%),
+    url('../img/background.png');
+    background-size: cover;
+    background-position: center center;
+    z-index: -1;
+    filter: grayscale();
+}
+header{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 2em 0;
+}
+header .nav-links ul{
+    display: flex;
+    gap: 4em;
+    justify-content: space-between;
+    color: #ffffff;
+}
+.Banner-section{
+    display: flex;
+    flex-direction: column;
+    gap: 6em;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 0 8em 0;
+}
+
+.Banner-section .three-words{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 4em;
+}
+.Banner-section .three-words span{
+    color: #ffffff;
+}
+.pros{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+.pros .pro-profiles{
+    display: flex;
+    color: #ffffff;
+    /* flex-wrap: wrap; */
+    gap: 8em;
+}
+.pro-profiles .profile img{
+    border-radius: 100px;
+}
+.quote-section{
+    background-color: #C271FF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.quote-section .quote-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    width: 70%;
+}
+.quote-content img{
+    border-radius: 100px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+.tutorials-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.tutorials-block{
+    display: flex;
+    gap: 4em;
+}
+.tutorial-card{
+    position: relative;
+    width: 300px;
+}
+.tutorial-card img{
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+}
+.tutorial-card .author{
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
+.tutorial-card .author img{
+    width: 30px;
+    height: 30px;
+    border-radius: 100px;
+}
+.tutorial-card .rating{
+    display: flex;
+    justify-content: space-between;
+}
+.tutorial-card .rating img{
+    width: 90px;
+    height: 30px;
+    object-fit:contain;
+}
+.membership-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #061629;
+    color: #ffffff;
+    text-align: center;
+}
+.memberships-block{
+    display: flex;
+    gap: 4em;
+}
+.membership-card{
+    width: 300px;
+}
+.faq-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.faq-block{
+    display: flex;
+    flex-direction: column;
+    gap: 4em;
+}
+.faq-row {
+    display: flex;
+    gap: 4em;
+}
+.faq-card{
+    width: 500px;
+}
+footer{
+    position: relative;
+    top: 0;
+    padding: 4em 0em;
+    background-color: #061629;
+}
+footer .global-block{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3em;
+}
+footer .row{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+}
+footer p{
+    color: #cccc;
+}
